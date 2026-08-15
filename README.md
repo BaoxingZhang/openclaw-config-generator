@@ -1,3 +1,5 @@
+
+
 # OpenClaw Config Generator
 
 ### OpenClaw 第三方 API 供应商配置插件
@@ -70,7 +72,7 @@ openclaw gateway restart
 
 如果你在没有桌面环境的云服务器上使用 OpenClaw，无法访问 Web UI，可以直接通过命令行完成配置。
 
-无需安装，使用 `npx` 即可运行：
+无需安装，在 Node.js ≥ 22 环境中使用 `npx` 即可运行：
 
 ```bash
 npx openclaw-config-generator list
